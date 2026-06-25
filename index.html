@@ -1,0 +1,258 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Portfolio — Fachinformatiker Application Development</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;600;700&family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<a href="#about" class="skip-link">Skip to content</a>
+
+<!-- Mobile top bar -->
+<div class="topbar">
+  <div class="brand"><span class="dots"><span class="dot r"></span><span class="dot y"></span><span class="dot g"></span></span> portfolio.tsx</div>
+  <nav aria-label="Sections">
+    <a href="#about" class="nav-link">About.Me</a>
+    <a href="#skills" class="nav-link">Skills.Json</a>
+    <a href="#projects" class="nav-link">Projects</a>
+    <a href="#certificates" class="nav-link">Certificates</a>
+    <a href="#contact" class="nav-link">Contact.Me</a>
+  </nav>
+</div>
+
+<div class="shell">
+  <!-- Sidebar (desktop) -->
+  <aside class="sidebar">
+    <div class="sidebar-brand">
+      <span class="dots"><span class="dot r"></span><span class="dot y"></span><span class="dot g"></span></span>
+      portfolio.tsx
+    </div>
+    <div class="tree-label">Explorer</div>
+    <a href="#about" class="tree-link nav-link"><span>About.Me</span></a>
+    <a href="#skills" class="tree-link nav-link"><span>Skills.Json</span></a>
+    <a href="#projects" class="tree-link nav-link"><span>Projects/</span></a>
+    <a href="#certificates" class="tree-link nav-link"><span>Certificates</span></a>
+    <a href="#contact" class="tree-link nav-link"><span>Contact.Me</span></a>
+    <div class="sidebar-footer">
+      branch: <span style="color:var(--teal)">main</span><br>
+      build: <span style="color:var(--accent)">ready ✓</span>
+    </div>
+  </aside>
+
+  <main id="about">
+    <div class="titlebar">
+      <div class="path"><span>~</span><span class="sep">/</span><span>portfolio</span><span class="sep">/</span><span style="color:var(--text)">main.tsx</span></div>
+      <div class="status"><span class="pulse"></span> available for Ausbildung</div>
+    </div>
+
+    <!-- Hero -->
+    <section class="hero">
+      <div class="eyebrow">Fachinformatiker – Application Development</div>
+      <h1>M.Amine Bendahhou<br><span class="hl">builds software that works.</span></h1>
+      <div class="role">&lt;Applicant /&gt; for Ausbildung in Application Development</div>
+      <p class="lede">
+        I've been teaching myself to code for years, I enjoy solving tricky problems, and I'm looking forward
+        to an Ausbildung in Germany where I can combine structured craft with real hands-on practice.
+      </p>
+      <div class="hero-actions">
+        <a href="#projects" class="btn btn-primary">View projects</a>
+        <a href="#contact" class="btn btn-ghost">Get in touch</a>
+      </div>
+
+      <div class="hero-console">
+        <div class="console-head"><span class="dots"><span class="dot r"></span><span class="dot y"></span><span class="dot g"></span></span></div>
+        <div class="console-body">
+          <div class="line"><span class="prompt">$</span> whoami</div>
+          <div class="line out">aspiring Fachinformatiker, Application Development</div>
+          <div class="line"><span class="prompt">$</span> status --ausbildung</div>
+          <div class="line out">ready to start<span class="caret"></span></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- About -->
+    <section id="about-content" aria-labelledby="about-heading">
+      <div class="eyebrow">About Me</div>
+      <h2 id="about-heading">About.Me</h2>
+      <div class="about-grid">
+        <div class="quote-block">
+          <p>
+            I taught myself web development <strong>through self-study</strong> — courses, personal projects,
+            and a lot of trial and error. Along the way I learned how to work independently into new
+            technologies and stick with a problem even when it isn't solved on the first try.
+          </p>
+          <p>
+            That same <strong>motivation and willingness to learn</strong> is what I want to bring to an
+            Ausbildung as a Fachinformatiker für Anwendungsentwicklung in Germany — learning from experienced
+            developers while contributing to real projects.
+          </p>
+        </div>
+        <div class="traits">
+          <span class="trait">Self-taught</span>
+          <span class="trait">Motivated</span>
+          <span class="trait">Team player</span>
+          <span class="trait">Problem-solver</span>
+          <span class="trait">Ready for an Ausbildung in Germany</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- Skills -->
+    <section id="skills" aria-labelledby="skills-heading">
+      <div class="eyebrow">Skills</div>
+      <h2 id="skills-heading">Skills.Json</h2>
+
+      <div class="skills-json">
+        <div><span class="punc">{</span></div>
+        <div class="skill-row"><span class="key">"languages"</span><span class="punc">:</span> <span class="arr">[</span><span class="str">"HTML"</span>, <span class="str">"CSS"</span>, <span class="str">"JavaScript"</span><span class="arr">]</span><span class="punc">,</span></div>
+        <div class="skill-row"><span class="key">"integration"</span><span class="punc">:</span> <span class="arr">[</span><span class="str">"APIs"</span><span class="arr">]</span><span class="punc">,</span></div>
+        <div class="skill-row"><span class="key">"approach"</span><span class="punc">:</span> <span class="arr">[</span><span class="str">"Problem-solving"</span><span class="arr">]</span></div>
+        <div><span class="punc">}</span></div>
+      </div>
+
+      <div class="skill-bars">
+        <div class="skill-chip">
+          <div class="name">HTML <span>semantic</span></div>
+          <div class="bar-track"><div class="bar-fill" style="width:88%"></div></div>
+        </div>
+        <div class="skill-chip">
+          <div class="name">CSS <span>responsive</span></div>
+          <div class="bar-track"><div class="bar-fill" style="width:85%"></div></div>
+        </div>
+        <div class="skill-chip">
+          <div class="name">JavaScript <span>DOM &amp; logic</span></div>
+          <div class="bar-track"><div class="bar-fill" style="width:82%"></div></div>
+        </div>
+        <div class="skill-chip">
+          <div class="name">APIs <span>fetch / REST</span></div>
+          <div class="bar-track"><div class="bar-fill" style="width:75%"></div></div>
+        </div>
+        <div class="skill-chip">
+          <div class="name">Problem-solving <span>debugging</span></div>
+          <div class="bar-track"><div class="bar-fill" style="width:90%"></div></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Projects -->
+    <section id="projects" aria-labelledby="projects-heading">
+      <div class="eyebrow">Selected Work</div>
+      <h2 id="projects-heading">Projects/</h2>
+
+      <div class="project-grid">
+
+        <article class="project-card">
+          <div class="card-head">
+            <span class="dots"><span class="dot r"></span><span class="dot y"></span><span class="dot g"></span></span>
+            <span class="card-tag">JS · API</span>
+          </div>
+          <div class="card-body">
+            <div class="card-title">Weather-App<span class="dim">.js</span></div>
+            <p class="card-desc">Weather app that fetches live data from an external weather API and displays it clearly by city.</p>
+            <a href="https://skyfallamine007-gif.github.io/Weather-App/" class="card-link" target="_blank" rel="noopener">→ View GitHub Repo</a>
+          </div>
+        </article>
+
+        <article class="project-card">
+          <div class="card-head">
+            <span class="dots"><span class="dot r"></span><span class="dot y"></span><span class="dot g"></span></span>
+            <span class="card-tag">JS · Algorithm</span>
+          </div>
+          <div class="card-body">
+            <div class="card-title">Roman-Numeral-Converter<span class="dim">.js</span></div>
+            <p class="card-desc">Converts Arabic numerals into Roman numerals, including input validation.</p>
+            <a href="https://skyfallamine007-gif.github.io/Roman-Numeral-Converter/" class="card-link" target="_blank" rel="noopener">→ View GitHub repo</a>
+          </div>
+        </article>
+
+        <article class="project-card">
+          <div class="card-head">
+            <span class="dots"><span class="dot r"></span><span class="dot y"></span><span class="dot g"></span></span>
+            <span class="card-tag">JS · Game logic</span>
+          </div>
+          <div class="card-body">
+            <div class="card-title">Rock-Paper-Scissors<span class="dim">.js</span></div>
+            <p class="card-desc">Rock-paper-scissors against the computer, with score tracking and randomized game logic.</p>
+         <!-- STILL NEEDS A REAL LINK -->    <a href="https://github.com/username/rock-paper-scissors" class="card-link" target="_blank" rel="noopener">→ View GitHub repo</a>
+          </div>
+        </article>
+
+        <article class="project-card">
+          <div class="card-head">
+            <span class="dots"><span class="dot r"></span><span class="dot y"></span><span class="dot g"></span></span>
+            <span class="card-tag">JS · String logic</span>
+          </div>
+          <div class="card-body">
+            <div class="card-title">Palindrome-Checker<span class="dim">.js</span></div>
+            <p class="card-desc">Checks input text for palindromes, automatically stripping special characters and ignoring case.</p>
+            <a href="https://skyfallamine007-gif.github.io/Palindrome-Checker/" class="card-link" target="_blank" rel="noopener">→ View GitHub repo</a>
+          </div>
+        </article>
+
+        <article class="project-card">
+          <div class="card-head">
+            <span class="dots"><span class="dot r"></span><span class="dot y"></span><span class="dot g"></span></span>
+            <span class="card-tag">JS · RegEx</span>
+          </div>
+          <div class="card-body">
+            <div class="card-title">US-Phone-Validator<span class="dim">.js</span></div>
+            <p class="card-desc">Validates US phone numbers across multiple formats using regular expressions.</p>
+            <a href="https://skyfallamine007-gif.github.io/Phone-Number-Checker/" class="card-link" target="_blank" rel="noopener">→ View GitHub repo</a>
+          </div>
+        </article>
+
+      </div>
+    </section>
+
+    <!-- Certificates -->
+    <section id="certificates" aria-labelledby="certificates-heading">
+      <div class="eyebrow">Credentials</div>
+      <h2 id="certificates-heading">Certificates.Me</h2>
+
+      <div class="cert-list">
+        <div class="cert-item">
+          <div class="cert-check">✓</div>
+          <div>
+            <div class="cert-title">Responsive Web Design</div>
+            <div class="cert-meta">freeCodeCamp · Certification</div>
+          </div>
+        </div>
+        <div class="cert-item">
+          <div class="cert-check">✓</div>
+          <div>
+            <div class="cert-title">JavaScript Algorithms and Data Structures</div>
+            <div class="cert-meta">freeCodeCamp · Certification</div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Contact -->
+    <section id="contact" aria-labelledby="contact-heading">
+      <div class="eyebrow">Contact</div>
+      <h2 id="contact-heading">Contact.Me</h2>
+
+      <div class="contact-terminal">
+        <div class="console-head"><span class="dots"><span class="dot r"></span><span class="dot y"></span><span class="dot g"></span></span></div>
+        <div class="contact-body">
+          <div class="line"><span class="prompt">$</span> Personal $EMAIL</div>
+          <div class="line"><p class="val">skyfallamine007@gmail.com</p></div>
+          <div class="line"><span class="prompt">$</span> My GitHub</div>
+          <div class="line"><a href="https://github.com/skyfallamine007-gif" class="val" target="_blank" rel="noopener">github.com/username</a></div>
+        </div>
+      </div>
+    </section>
+
+    <footer>
+      © <span id="year"></span> M.Amine Bendahhou — built with HTML, CSS &amp; JavaScript.
+    </footer>
+  </main>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
